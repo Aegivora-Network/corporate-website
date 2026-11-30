@@ -16,7 +16,7 @@ navigation.querySelectorAll('a').forEach((link) => {
   });
 });
 
-document.querySelector('#year').textContent = new Date().getFullYear();
+document.querySelector('#copyright-year').textContent = `© ${new Date().getFullYear()} Aegivora Network`;
 
 // Progressive reveal: content remains visible if JavaScript or observers are unavailable.
 const revealItems = document.querySelectorAll(
